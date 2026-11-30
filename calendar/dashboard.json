@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T22:11:15.883Z",
+  "generatedAt": "2026-11-30T13:55:56.550Z",
   "school": {
     "name": "West Somerville Neighborhood School",
     "shortName": "WSNS",
@@ -17,28 +17,6 @@
     "school": "https://somerville.k12.ma.us/schools/west-somerville-neighborhood-school-pk%E2%80%938"
   },
   "days": [
-    {
-      "date": "2026-11-29",
-      "status": {
-        "type": "weekend",
-        "label": "Weekend",
-        "detail": "No school",
-        "dismissal": null
-      },
-      "lunch": null,
-      "breakfast": null,
-      "weather": {
-        "code": 3,
-        "label": "Cloudy",
-        "icon": "cloud",
-        "high": 56,
-        "low": 40,
-        "rainChance": 1,
-        "precip": 0,
-        "wind": 10
-      },
-      "pack": null
-    },
     {
       "date": "2026-11-30",
       "status": {
@@ -160,8 +138,8 @@
         "high": 57,
         "low": 35,
         "rainChance": 94,
-        "precip": 0.555,
-        "wind": 14
+        "precip": 0.283,
+        "wind": 15
       },
       "pack": "rain jacket · light jacket"
     },
@@ -295,13 +273,13 @@
         "code": 3,
         "label": "Cloudy",
         "icon": "cloud",
-        "high": 46,
+        "high": 42,
         "low": 32,
-        "rainChance": 0,
+        "rainChance": 1,
         "precip": 0,
-        "wind": 11
+        "wind": 10
       },
-      "pack": "light jacket"
+      "pack": "warm coat"
     },
     {
       "date": "2026-12-02",
@@ -421,11 +399,11 @@
         "code": 3,
         "label": "Cloudy",
         "icon": "cloud",
-        "high": 49,
-        "low": 37,
+        "high": 48,
+        "low": 36,
         "rainChance": 0,
         "precip": 0,
-        "wind": 6
+        "wind": 5
       },
       "pack": "light jacket"
     },
@@ -547,11 +525,11 @@
         "code": 3,
         "label": "Cloudy",
         "icon": "cloud",
-        "high": 55,
+        "high": 56,
         "low": 40,
         "rainChance": 0,
         "precip": 0,
-        "wind": 11
+        "wind": 13
       },
       "pack": "light jacket"
     },
@@ -685,11 +663,11 @@
         "code": 3,
         "label": "Cloudy",
         "icon": "cloud",
-        "high": 52,
-        "low": 45,
-        "rainChance": 35,
+        "high": 53,
+        "low": 41,
+        "rainChance": 34,
         "precip": 0,
-        "wind": 11
+        "wind": 13
       },
       "pack": "light jacket"
     },
@@ -704,14 +682,14 @@
       "lunch": null,
       "breakfast": null,
       "weather": {
-        "code": 55,
+        "code": 53,
         "label": "Drizzle",
         "icon": "rain",
-        "high": 53,
-        "low": 44,
-        "rainChance": 68,
-        "precip": 0.272,
-        "wind": 13
+        "high": 48,
+        "low": 40,
+        "rainChance": 70,
+        "precip": 0.189,
+        "wind": 12
       },
       "pack": null
     },
@@ -726,12 +704,12 @@
       "lunch": null,
       "breakfast": null,
       "weather": {
-        "code": 3,
-        "label": "Cloudy",
-        "icon": "cloud",
+        "code": 2,
+        "label": "Partly cloudy",
+        "icon": "partly",
         "high": 45,
-        "low": 31,
-        "rainChance": 10,
+        "low": 36,
+        "rainChance": 11,
         "precip": 0,
         "wind": 14
       },
@@ -888,14 +866,14 @@
       },
       "breakfast": null,
       "weather": {
-        "code": 75,
-        "label": "Snow",
-        "icon": "snow",
-        "high": 38,
-        "low": 31,
-        "rainChance": 32,
-        "precip": 0.354,
-        "wind": 12
+        "code": 53,
+        "label": "Drizzle",
+        "icon": "rain",
+        "high": 40,
+        "low": 36,
+        "rainChance": 40,
+        "precip": 0.106,
+        "wind": 9
       },
       "pack": "rain jacket · warm coat"
     },
@@ -1032,14 +1010,14 @@
       },
       "breakfast": null,
       "weather": {
-        "code": 51,
-        "label": "Drizzle",
-        "icon": "rain",
-        "high": 39,
-        "low": 31,
-        "rainChance": 32,
-        "precip": 0.024,
-        "wind": 9
+        "code": 3,
+        "label": "Cloudy",
+        "icon": "cloud",
+        "high": 42,
+        "low": 33,
+        "rainChance": 33,
+        "precip": 0,
+        "wind": 10
       },
       "pack": "warm coat"
     },
@@ -1158,16 +1136,16 @@
       },
       "breakfast": null,
       "weather": {
-        "code": 61,
-        "label": "Rain",
+        "code": 55,
+        "label": "Drizzle",
         "icon": "rain",
-        "high": 39,
+        "high": 41,
         "low": 32,
-        "rainChance": 31,
-        "precip": 0.205,
-        "wind": 5
+        "rainChance": 27,
+        "precip": 0.043,
+        "wind": 8
       },
-      "pack": "rain jacket · warm coat"
+      "pack": "warm coat"
     },
     {
       "date": "2026-12-10",
@@ -1296,16 +1274,16 @@
       },
       "breakfast": null,
       "weather": {
-        "code": 61,
+        "code": 80,
         "label": "Rain",
         "icon": "rain",
-        "high": 44,
-        "low": 35,
-        "rainChance": 17,
-        "precip": 0.209,
-        "wind": 11
+        "high": 52,
+        "low": 39,
+        "rainChance": 27,
+        "precip": 0.925,
+        "wind": 18
       },
-      "pack": "rain jacket · warm coat"
+      "pack": "rain jacket · light jacket"
     },
     {
       "date": "2026-12-11",
@@ -1446,14 +1424,14 @@
       },
       "breakfast": null,
       "weather": {
-        "code": 53,
-        "label": "Drizzle",
-        "icon": "rain",
-        "high": 42,
-        "low": 32,
-        "rainChance": 23,
-        "precip": 0.031,
-        "wind": 9
+        "code": 2,
+        "label": "Partly cloudy",
+        "icon": "partly",
+        "high": 43,
+        "low": 37,
+        "rainChance": 35,
+        "precip": 0,
+        "wind": 13
       },
       "pack": "warm coat"
     },
@@ -1468,14 +1446,36 @@
       "lunch": null,
       "breakfast": null,
       "weather": {
-        "code": 53,
-        "label": "Drizzle",
+        "code": 3,
+        "label": "Cloudy",
+        "icon": "cloud",
+        "high": 43,
+        "low": 34,
+        "rainChance": 19,
+        "precip": 0,
+        "wind": 12
+      },
+      "pack": null
+    },
+    {
+      "date": "2026-12-13",
+      "status": {
+        "type": "weekend",
+        "label": "Weekend",
+        "detail": "No school",
+        "dismissal": null
+      },
+      "lunch": null,
+      "breakfast": null,
+      "weather": {
+        "code": 61,
+        "label": "Rain",
         "icon": "rain",
-        "high": 42,
-        "low": 36,
-        "rainChance": 26,
-        "precip": 0.157,
-        "wind": 8
+        "high": 46,
+        "low": 37,
+        "rainChance": 29,
+        "precip": 0.331,
+        "wind": 12
       },
       "pack": null
     }
