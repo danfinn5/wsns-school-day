@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T08:44:30.390Z",
+  "generatedAt": "2026-12-04T18:07:11.390Z",
   "school": {
     "name": "West Somerville Neighborhood School",
     "shortName": "WSNS",
@@ -143,8 +143,17 @@
         "source": "School Menu Connector"
       },
       "breakfast": null,
-      "weather": null,
-      "pack": null
+      "weather": {
+        "code": 3,
+        "label": "Cloudy",
+        "icon": "cloud",
+        "high": 55,
+        "low": 40,
+        "rainChance": 6,
+        "precip": 0,
+        "wind": 8
+      },
+      "pack": "light jacket"
     },
     {
       "date": "2026-12-05",
@@ -156,7 +165,16 @@
       },
       "lunch": null,
       "breakfast": null,
-      "weather": null,
+      "weather": {
+        "code": 61,
+        "label": "Rain",
+        "icon": "rain",
+        "high": 60,
+        "low": 40,
+        "rainChance": 83,
+        "precip": 0.114,
+        "wind": 13
+      },
       "pack": null
     },
     {
@@ -169,7 +187,16 @@
       },
       "lunch": null,
       "breakfast": null,
-      "weather": null,
+      "weather": {
+        "code": 3,
+        "label": "Cloudy",
+        "icon": "cloud",
+        "high": 46,
+        "low": 34,
+        "rainChance": 8,
+        "precip": 0,
+        "wind": 10
+      },
       "pack": null
     },
     {
@@ -322,8 +349,17 @@
         "source": "School Menu Connector"
       },
       "breakfast": null,
-      "weather": null,
-      "pack": null
+      "weather": {
+        "code": 63,
+        "label": "Rain",
+        "icon": "rain",
+        "high": 62,
+        "low": 41,
+        "rainChance": 98,
+        "precip": 0.469,
+        "wind": 18
+      },
+      "pack": "rain jacket"
     },
     {
       "date": "2026-12-08",
@@ -457,8 +493,17 @@
         "source": "School Menu Connector"
       },
       "breakfast": null,
-      "weather": null,
-      "pack": null
+      "weather": {
+        "code": 0,
+        "label": "Clear",
+        "icon": "sun",
+        "high": 49,
+        "low": 38,
+        "rainChance": 1,
+        "precip": 0,
+        "wind": 8
+      },
+      "pack": "light jacket"
     },
     {
       "date": "2026-12-09",
@@ -574,8 +619,17 @@
         "source": "School Menu Connector"
       },
       "breakfast": null,
-      "weather": null,
-      "pack": null
+      "weather": {
+        "code": 0,
+        "label": "Clear",
+        "icon": "sun",
+        "high": 49,
+        "low": 37,
+        "rainChance": 5,
+        "precip": 0,
+        "wind": 11
+      },
+      "pack": "light jacket"
     },
     {
       "date": "2026-12-10",
@@ -703,8 +757,17 @@
         "source": "School Menu Connector"
       },
       "breakfast": null,
-      "weather": null,
-      "pack": null
+      "weather": {
+        "code": 51,
+        "label": "Drizzle",
+        "icon": "rain",
+        "high": 48,
+        "low": 37,
+        "rainChance": 27,
+        "precip": 0.004,
+        "wind": 7
+      },
+      "pack": "light jacket"
     },
     {
       "date": "2026-12-11",
@@ -844,8 +907,17 @@
         "source": "School Menu Connector"
       },
       "breakfast": null,
-      "weather": null,
-      "pack": null
+      "weather": {
+        "code": 80,
+        "label": "Rain",
+        "icon": "rain",
+        "high": 45,
+        "low": 39,
+        "rainChance": 34,
+        "precip": 0.563,
+        "wind": 11
+      },
+      "pack": "rain jacket · light jacket"
     },
     {
       "date": "2026-12-12",
@@ -857,7 +929,16 @@
       },
       "lunch": null,
       "breakfast": null,
-      "weather": null,
+      "weather": {
+        "code": 3,
+        "label": "Cloudy",
+        "icon": "cloud",
+        "high": 47,
+        "low": 38,
+        "rainChance": 15,
+        "precip": 0,
+        "wind": 10
+      },
       "pack": null
     },
     {
@@ -870,7 +951,16 @@
       },
       "lunch": null,
       "breakfast": null,
-      "weather": null,
+      "weather": {
+        "code": 3,
+        "label": "Cloudy",
+        "icon": "cloud",
+        "high": 52,
+        "low": 36,
+        "rainChance": 13,
+        "precip": 0,
+        "wind": 10
+      },
       "pack": null
     },
     {
@@ -987,8 +1077,17 @@
         "source": "School Menu Connector"
       },
       "breakfast": null,
-      "weather": null,
-      "pack": null
+      "weather": {
+        "code": 80,
+        "label": "Rain",
+        "icon": "rain",
+        "high": 55,
+        "low": 46,
+        "rainChance": 31,
+        "precip": 0.26,
+        "wind": 10
+      },
+      "pack": "rain jacket · light jacket"
     },
     {
       "date": "2026-12-15",
@@ -1134,8 +1233,17 @@
         "source": "School Menu Connector"
       },
       "breakfast": null,
-      "weather": null,
-      "pack": null
+      "weather": {
+        "code": 65,
+        "label": "Rain",
+        "icon": "rain",
+        "high": 61,
+        "low": 50,
+        "rainChance": 22,
+        "precip": 1.205,
+        "wind": 18
+      },
+      "pack": "rain jacket · light jacket"
     },
     {
       "date": "2026-12-16",
@@ -1251,8 +1359,17 @@
         "source": "School Menu Connector"
       },
       "breakfast": null,
-      "weather": null,
-      "pack": null
+      "weather": {
+        "code": 3,
+        "label": "Cloudy",
+        "icon": "cloud",
+        "high": 51,
+        "low": 44,
+        "rainChance": 47,
+        "precip": 0,
+        "wind": 8
+      },
+      "pack": "rain jacket · light jacket"
     },
     {
       "date": "2026-12-17",
@@ -1374,8 +1491,17 @@
         "source": "School Menu Connector"
       },
       "breakfast": null,
-      "weather": null,
-      "pack": null
+      "weather": {
+        "code": 51,
+        "label": "Drizzle",
+        "icon": "rain",
+        "high": 49,
+        "low": 41,
+        "rainChance": 61,
+        "precip": 0.004,
+        "wind": 9
+      },
+      "pack": "rain jacket · light jacket"
     }
   ],
   "upcoming": [
@@ -1460,7 +1586,5 @@
       "title": "Early release Wednesday — 1:00 PM dismissal"
     }
   ],
-  "warnings": [
-    "Weather is temporarily unavailable."
-  ]
+  "warnings": []
 }
