@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T02:56:09.906Z",
+  "generatedAt": "2026-12-05T12:12:19.203Z",
   "school": {
     "name": "West Somerville Neighborhood School",
     "shortName": "WSNS",
@@ -18,144 +18,6 @@
   },
   "days": [
     {
-      "date": "2026-12-04",
-      "status": {
-        "type": "regular",
-        "label": "Regular school day",
-        "detail": "8:10 AM–2:35 PM",
-        "dismissal": "2:35 PM"
-      },
-      "lunch": {
-        "entrees": [
-          {
-            "name": "Chicken Scampi",
-            "category": "Hot Entree",
-            "group": "Hot Entree",
-            "allergens": []
-          },
-          {
-            "name": "Scampi without Chicken",
-            "category": "Hot Entree",
-            "group": "Hot Entree",
-            "allergens": []
-          }
-        ],
-        "sides": [
-          {
-            "name": "Fresh Baked Garlic Bread",
-            "category": "Side",
-            "group": "Hot Entree",
-            "allergens": []
-          }
-        ],
-        "all": [
-          {
-            "name": "Chicken Scampi",
-            "category": "Hot Entree",
-            "group": "Hot Entree",
-            "allergens": []
-          },
-          {
-            "name": "Scampi without Chicken",
-            "category": "Hot Entree",
-            "group": "Hot Entree",
-            "allergens": []
-          },
-          {
-            "name": "Fresh Baked Garlic Bread",
-            "category": "Side",
-            "group": "Hot Entree",
-            "allergens": []
-          },
-          {
-            "name": "Ham Sandwich with Cheese",
-            "category": "Deli",
-            "group": "Deli",
-            "allergens": []
-          },
-          {
-            "name": "Power Pack: Harvest Salsa, Salsa, Tortilla Chips, Fruit, V",
-            "category": "Deli",
-            "group": "Deli",
-            "allergens": []
-          },
-          {
-            "name": "Grab and Go Salad",
-            "category": "Grab and Go Salad",
-            "group": "Grab & Go Salad",
-            "allergens": []
-          },
-          {
-            "name": "Assorted Bean and Hummus Proteins",
-            "category": "Grab and Go Salad",
-            "group": "Grab & Go Salad",
-            "allergens": []
-          },
-          {
-            "name": "Assorted Egg and Cheese Proteins",
-            "category": "Grab and Go Salad",
-            "group": "Grab & Go Salad",
-            "allergens": []
-          },
-          {
-            "name": "Grilled Chicken Breast",
-            "category": "Grab and Go Salad",
-            "group": "Grab & Go Salad",
-            "allergens": []
-          },
-          {
-            "name": "Pita Bread",
-            "category": "Side",
-            "group": "Grab & Go Salad",
-            "allergens": []
-          },
-          {
-            "name": "Assorted Fruit",
-            "category": "Fruit",
-            "group": "Shared Items (Milk, Fruit, Veg, Dessert)",
-            "allergens": []
-          },
-          {
-            "name": "1% White Milk",
-            "category": "Milk",
-            "group": "Shared Items (Milk, Fruit, Veg, Dessert)",
-            "allergens": []
-          },
-          {
-            "name": "Skim Milk",
-            "category": "Milk",
-            "group": "Shared Items (Milk, Fruit, Veg, Dessert)",
-            "allergens": []
-          },
-          {
-            "name": "Chocolate Milk",
-            "category": "Milk",
-            "group": "Shared Items (Milk, Fruit, Veg, Dessert)",
-            "allergens": []
-          },
-          {
-            "name": "Assorted Fresh Cut Vegetables",
-            "category": "Vegetable",
-            "group": "Shared Items (Milk, Fruit, Veg, Dessert)",
-            "allergens": []
-          }
-        ],
-        "source": "School Menu Connector"
-      },
-      "breakfast": null,
-      "weather": {
-        "code": 3,
-        "label": "Cloudy",
-        "icon": "cloud",
-        "high": 54,
-        "low": 40,
-        "rainChance": 4,
-        "precip": 0,
-        "wind": 8
-      },
-      "pack": "light jacket"
-    },
-    {
       "date": "2026-12-05",
       "status": {
         "type": "weekend",
@@ -169,11 +31,11 @@
         "code": 63,
         "label": "Rain",
         "icon": "rain",
-        "high": 59,
+        "high": 61,
         "low": 39,
-        "rainChance": 90,
-        "precip": 0.169,
-        "wind": 12
+        "rainChance": 100,
+        "precip": 0.555,
+        "wind": 13
       },
       "pack": null
     },
@@ -191,9 +53,9 @@
         "code": 3,
         "label": "Cloudy",
         "icon": "cloud",
-        "high": 46,
+        "high": 44,
         "low": 34,
-        "rainChance": 12,
+        "rainChance": 13,
         "precip": 0,
         "wind": 9
       },
@@ -353,13 +215,13 @@
         "code": 63,
         "label": "Rain",
         "icon": "rain",
-        "high": 64,
-        "low": 41,
-        "rainChance": 98,
-        "precip": 0.48,
-        "wind": 20
+        "high": 61,
+        "low": 39,
+        "rainChance": 97,
+        "precip": 0.508,
+        "wind": 18
       },
-      "pack": "rain jacket"
+      "pack": "rain jacket · light jacket"
     },
     {
       "date": "2026-12-08",
@@ -497,11 +359,11 @@
         "code": 3,
         "label": "Cloudy",
         "icon": "cloud",
-        "high": 48,
-        "low": 37,
-        "rainChance": 1,
+        "high": 46,
+        "low": 36,
+        "rainChance": 4,
         "precip": 0,
-        "wind": 8
+        "wind": 6
       },
       "pack": "light jacket"
     },
@@ -620,14 +482,14 @@
       },
       "breakfast": null,
       "weather": {
-        "code": 0,
-        "label": "Clear",
-        "icon": "sun",
-        "high": 51,
-        "low": 37,
-        "rainChance": 3,
+        "code": 3,
+        "label": "Cloudy",
+        "icon": "cloud",
+        "high": 49,
+        "low": 38,
+        "rainChance": 2,
         "precip": 0,
-        "wind": 8
+        "wind": 11
       },
       "pack": "light jacket"
     },
@@ -758,16 +620,16 @@
       },
       "breakfast": null,
       "weather": {
-        "code": 80,
-        "label": "Rain",
+        "code": 51,
+        "label": "Drizzle",
         "icon": "rain",
-        "high": 47,
-        "low": 38,
-        "rainChance": 31,
-        "precip": 0.339,
-        "wind": 6
+        "high": 46,
+        "low": 34,
+        "rainChance": 32,
+        "precip": 0.008,
+        "wind": 10
       },
-      "pack": "rain jacket · light jacket"
+      "pack": "light jacket"
     },
     {
       "date": "2026-12-11",
@@ -908,16 +770,16 @@
       },
       "breakfast": null,
       "weather": {
-        "code": 61,
+        "code": 81,
         "label": "Rain",
         "icon": "rain",
-        "high": 43,
-        "low": 38,
+        "high": 46,
+        "low": 37,
         "rainChance": 36,
-        "precip": 0.335,
-        "wind": 13
+        "precip": 2.295,
+        "wind": 26
       },
-      "pack": "rain jacket · warm coat"
+      "pack": "rain jacket · light jacket · windy"
     },
     {
       "date": "2026-12-12",
@@ -930,14 +792,14 @@
       "lunch": null,
       "breakfast": null,
       "weather": {
-        "code": 1,
-        "label": "Partly cloudy",
-        "icon": "partly",
-        "high": 48,
-        "low": 38,
-        "rainChance": 12,
+        "code": 3,
+        "label": "Cloudy",
+        "icon": "cloud",
+        "high": 46,
+        "low": 36,
+        "rainChance": 11,
         "precip": 0,
-        "wind": 12
+        "wind": 16
       },
       "pack": null
     },
@@ -952,14 +814,14 @@
       "lunch": null,
       "breakfast": null,
       "weather": {
-        "code": 3,
-        "label": "Cloudy",
-        "icon": "cloud",
-        "high": 53,
-        "low": 36,
-        "rainChance": 18,
+        "code": 2,
+        "label": "Partly cloudy",
+        "icon": "partly",
+        "high": 55,
+        "low": 39,
+        "rainChance": 22,
         "precip": 0,
-        "wind": 9
+        "wind": 13
       },
       "pack": null
     },
@@ -1078,14 +940,14 @@
       },
       "breakfast": null,
       "weather": {
-        "code": 80,
+        "code": 81,
         "label": "Rain",
         "icon": "rain",
-        "high": 60,
+        "high": 55,
         "low": 43,
-        "rainChance": 33,
-        "precip": 0.744,
-        "wind": 16
+        "rainChance": 29,
+        "precip": 1.634,
+        "wind": 20
       },
       "pack": "rain jacket · light jacket"
     },
@@ -1234,14 +1096,14 @@
       },
       "breakfast": null,
       "weather": {
-        "code": 3,
-        "label": "Cloudy",
-        "icon": "cloud",
-        "high": 60,
-        "low": 43,
+        "code": 51,
+        "label": "Drizzle",
+        "icon": "rain",
+        "high": 54,
+        "low": 37,
         "rainChance": 20,
-        "precip": 0,
-        "wind": 15
+        "precip": 0.008,
+        "wind": 18
       },
       "pack": "light jacket"
     },
@@ -1360,16 +1222,16 @@
       },
       "breakfast": null,
       "weather": {
-        "code": 51,
-        "label": "Drizzle",
-        "icon": "rain",
-        "high": 53,
-        "low": 40,
-        "rainChance": 46,
-        "precip": 0.004,
+        "code": 45,
+        "label": "Fog",
+        "icon": "fog",
+        "high": 43,
+        "low": 34,
+        "rainChance": 35,
+        "precip": 0,
         "wind": 8
       },
-      "pack": "rain jacket · light jacket"
+      "pack": "warm coat"
     },
     {
       "date": "2026-12-17",
@@ -1492,14 +1354,152 @@
       },
       "breakfast": null,
       "weather": {
-        "code": 81,
+        "code": 80,
         "label": "Rain",
         "icon": "rain",
-        "high": 58,
-        "low": 37,
-        "rainChance": 48,
-        "precip": 0.622,
-        "wind": 17
+        "high": 50,
+        "low": 43,
+        "rainChance": 35,
+        "precip": 0.862,
+        "wind": 22
+      },
+      "pack": "rain jacket · light jacket · windy"
+    },
+    {
+      "date": "2026-12-18",
+      "status": {
+        "type": "regular",
+        "label": "Regular school day",
+        "detail": "8:10 AM–2:35 PM",
+        "dismissal": "2:35 PM"
+      },
+      "lunch": {
+        "entrees": [
+          {
+            "name": "Spinach, Tomatoes, and Pasta with Chicken",
+            "category": "Hot Entree",
+            "group": "Hot Entree",
+            "allergens": []
+          },
+          {
+            "name": "Spinach, Tomatoes, and Pasta with Cheese",
+            "category": "Hot Entree",
+            "group": "Hot Entree",
+            "allergens": []
+          }
+        ],
+        "sides": [
+          {
+            "name": "Fresh Baked Garlic Bread",
+            "category": "Side",
+            "group": "Hot Entree",
+            "allergens": []
+          }
+        ],
+        "all": [
+          {
+            "name": "Spinach, Tomatoes, and Pasta with Chicken",
+            "category": "Hot Entree",
+            "group": "Hot Entree",
+            "allergens": []
+          },
+          {
+            "name": "Spinach, Tomatoes, and Pasta with Cheese",
+            "category": "Hot Entree",
+            "group": "Hot Entree",
+            "allergens": []
+          },
+          {
+            "name": "Fresh Baked Garlic Bread",
+            "category": "Side",
+            "group": "Hot Entree",
+            "allergens": []
+          },
+          {
+            "name": "Turkey Sandwich with Cheese",
+            "category": "Deli",
+            "group": "Deli",
+            "allergens": []
+          },
+          {
+            "name": "Power Pack: Yogurt, Granola, Veggie, Fruit",
+            "category": "Deli",
+            "group": "Deli",
+            "allergens": []
+          },
+          {
+            "name": "Grab and Go Salad",
+            "category": "Grab and Go Salad",
+            "group": "Grab & Go Salad",
+            "allergens": []
+          },
+          {
+            "name": "Assorted Bean and Hummus Proteins",
+            "category": "Grab and Go Salad",
+            "group": "Grab & Go Salad",
+            "allergens": []
+          },
+          {
+            "name": "Assorted Egg and Cheese Proteins",
+            "category": "Grab and Go Salad",
+            "group": "Grab & Go Salad",
+            "allergens": []
+          },
+          {
+            "name": "Grilled Chicken Breast",
+            "category": "Grab and Go Salad",
+            "group": "Grab & Go Salad",
+            "allergens": []
+          },
+          {
+            "name": "Pita Bread",
+            "category": "Side",
+            "group": "Grab & Go Salad",
+            "allergens": []
+          },
+          {
+            "name": "Assorted Fruit",
+            "category": "Fruit",
+            "group": "Shared Items (Milk, Fruit, Veg, Dessert)",
+            "allergens": []
+          },
+          {
+            "name": "Assorted Fresh Cut Vegetables",
+            "category": "Vegetable",
+            "group": "Shared Items (Milk, Fruit, Veg, Dessert)",
+            "allergens": []
+          },
+          {
+            "name": "1% White Milk",
+            "category": "Milk",
+            "group": "Shared Items (Milk, Fruit, Veg, Dessert)",
+            "allergens": []
+          },
+          {
+            "name": "Skim Milk",
+            "category": "Milk",
+            "group": "Shared Items (Milk, Fruit, Veg, Dessert)",
+            "allergens": []
+          },
+          {
+            "name": "Chocolate Milk",
+            "category": "Milk",
+            "group": "Shared Items (Milk, Fruit, Veg, Dessert)",
+            "allergens": []
+          }
+        ],
+        "source": "School Menu Connector"
+      },
+      "breakfast": null,
+      "weather": {
+        "code": 80,
+        "label": "Rain",
+        "icon": "rain",
+        "high": 50,
+        "low": 33,
+        "rainChance": 24,
+        "precip": 0.295,
+        "wind": 18
       },
       "pack": "rain jacket · light jacket"
     }
