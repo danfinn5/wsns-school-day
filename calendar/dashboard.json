@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T12:09:42.390Z",
+  "generatedAt": "2026-12-06T22:24:22.140Z",
   "school": {
     "name": "West Somerville Neighborhood School",
     "shortName": "WSNS",
@@ -27,16 +27,7 @@
       },
       "lunch": null,
       "breakfast": null,
-      "weather": {
-        "code": 3,
-        "label": "Cloudy",
-        "icon": "cloud",
-        "high": 41,
-        "low": 32,
-        "rainChance": 8,
-        "precip": 0,
-        "wind": 10
-      },
+      "weather": null,
       "pack": null
     },
     {
@@ -189,17 +180,8 @@
         "source": "School Menu Connector"
       },
       "breakfast": null,
-      "weather": {
-        "code": 63,
-        "label": "Rain",
-        "icon": "rain",
-        "high": 65,
-        "low": 35,
-        "rainChance": 100,
-        "precip": 0.543,
-        "wind": 21
-      },
-      "pack": "rain jacket"
+      "weather": null,
+      "pack": null
     },
     {
       "date": "2026-12-08",
@@ -333,17 +315,8 @@
         "source": "School Menu Connector"
       },
       "breakfast": null,
-      "weather": {
-        "code": 2,
-        "label": "Partly cloudy",
-        "icon": "partly",
-        "high": 46,
-        "low": 38,
-        "rainChance": 0,
-        "precip": 0,
-        "wind": 11
-      },
-      "pack": "light jacket"
+      "weather": null,
+      "pack": null
     },
     {
       "date": "2026-12-09",
@@ -459,17 +432,8 @@
         "source": "School Menu Connector"
       },
       "breakfast": null,
-      "weather": {
-        "code": 3,
-        "label": "Cloudy",
-        "icon": "cloud",
-        "high": 49,
-        "low": 36,
-        "rainChance": 0,
-        "precip": 0,
-        "wind": 12
-      },
-      "pack": "light jacket"
+      "weather": null,
+      "pack": null
     },
     {
       "date": "2026-12-10",
@@ -597,17 +561,8 @@
         "source": "School Menu Connector"
       },
       "breakfast": null,
-      "weather": {
-        "code": 51,
-        "label": "Drizzle",
-        "icon": "rain",
-        "high": 43,
-        "low": 36,
-        "rainChance": 25,
-        "precip": 0.028,
-        "wind": 5
-      },
-      "pack": "warm coat"
+      "weather": null,
+      "pack": null
     },
     {
       "date": "2026-12-11",
@@ -747,17 +702,8 @@
         "source": "School Menu Connector"
       },
       "breakfast": null,
-      "weather": {
-        "code": 51,
-        "label": "Drizzle",
-        "icon": "rain",
-        "high": 44,
-        "low": 38,
-        "rainChance": 39,
-        "precip": 0.024,
-        "wind": 9
-      },
-      "pack": "warm coat"
+      "weather": null,
+      "pack": null
     },
     {
       "date": "2026-12-12",
@@ -769,16 +715,7 @@
       },
       "lunch": null,
       "breakfast": null,
-      "weather": {
-        "code": 0,
-        "label": "Clear",
-        "icon": "sun",
-        "high": 47,
-        "low": 35,
-        "rainChance": 28,
-        "precip": 0,
-        "wind": 10
-      },
+      "weather": null,
       "pack": null
     },
     {
@@ -791,16 +728,7 @@
       },
       "lunch": null,
       "breakfast": null,
-      "weather": {
-        "code": 2,
-        "label": "Partly cloudy",
-        "icon": "partly",
-        "high": 58,
-        "low": 42,
-        "rainChance": 12,
-        "precip": 0,
-        "wind": 13
-      },
+      "weather": null,
       "pack": null
     },
     {
@@ -917,17 +845,8 @@
         "source": "School Menu Connector"
       },
       "breakfast": null,
-      "weather": {
-        "code": 81,
-        "label": "Rain",
-        "icon": "rain",
-        "high": 60,
-        "low": 53,
-        "rainChance": 50,
-        "precip": 0.76,
-        "wind": 12
-      },
-      "pack": "rain jacket · light jacket"
+      "weather": null,
+      "pack": null
     },
     {
       "date": "2026-12-15",
@@ -1073,17 +992,8 @@
         "source": "School Menu Connector"
       },
       "breakfast": null,
-      "weather": {
-        "code": 51,
-        "label": "Drizzle",
-        "icon": "rain",
-        "high": 59,
-        "low": 43,
-        "rainChance": 47,
-        "precip": 0.043,
-        "wind": 10
-      },
-      "pack": "rain jacket · light jacket"
+      "weather": null,
+      "pack": null
     },
     {
       "date": "2026-12-16",
@@ -1199,17 +1109,8 @@
         "source": "School Menu Connector"
       },
       "breakfast": null,
-      "weather": {
-        "code": 3,
-        "label": "Cloudy",
-        "icon": "cloud",
-        "high": 43,
-        "low": 35,
-        "rainChance": 19,
-        "precip": 0,
-        "wind": 14
-      },
-      "pack": "warm coat"
+      "weather": null,
+      "pack": null
     },
     {
       "date": "2026-12-17",
@@ -1331,17 +1232,8 @@
         "source": "School Menu Connector"
       },
       "breakfast": null,
-      "weather": {
-        "code": 3,
-        "label": "Cloudy",
-        "icon": "cloud",
-        "high": 44,
-        "low": 35,
-        "rainChance": 23,
-        "precip": 0,
-        "wind": 14
-      },
-      "pack": "warm coat"
+      "weather": null,
+      "pack": null
     },
     {
       "date": "2026-12-18",
@@ -1469,17 +1361,8 @@
         "source": "School Menu Connector"
       },
       "breakfast": null,
-      "weather": {
-        "code": 51,
-        "label": "Drizzle",
-        "icon": "rain",
-        "high": 47,
-        "low": 35,
-        "rainChance": 18,
-        "precip": 0.012,
-        "wind": 12
-      },
-      "pack": "light jacket"
+      "weather": null,
+      "pack": null
     },
     {
       "date": "2026-12-19",
@@ -1491,16 +1374,7 @@
       },
       "lunch": null,
       "breakfast": null,
-      "weather": {
-        "code": 2,
-        "label": "Partly cloudy",
-        "icon": "partly",
-        "high": 40,
-        "low": 32,
-        "rainChance": 14,
-        "precip": 0,
-        "wind": 8
-      },
+      "weather": null,
       "pack": null
     }
   ],
@@ -1586,5 +1460,7 @@
       "title": "Early release Wednesday — 1:00 PM dismissal"
     }
   ],
-  "warnings": []
+  "warnings": [
+    "Weather is temporarily unavailable."
+  ]
 }
