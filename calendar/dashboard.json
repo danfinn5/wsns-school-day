@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T22:24:22.140Z",
+  "generatedAt": "2026-12-07T13:45:56.259Z",
   "school": {
     "name": "West Somerville Neighborhood School",
     "shortName": "WSNS",
@@ -17,19 +17,6 @@
     "school": "https://somerville.k12.ma.us/schools/west-somerville-neighborhood-school-pk%E2%80%938"
   },
   "days": [
-    {
-      "date": "2026-12-06",
-      "status": {
-        "type": "weekend",
-        "label": "Weekend",
-        "detail": "No school",
-        "dismissal": null
-      },
-      "lunch": null,
-      "breakfast": null,
-      "weather": null,
-      "pack": null
-    },
     {
       "date": "2026-12-07",
       "status": {
@@ -180,8 +167,17 @@
         "source": "School Menu Connector"
       },
       "breakfast": null,
-      "weather": null,
-      "pack": null
+      "weather": {
+        "code": 65,
+        "label": "Rain",
+        "icon": "rain",
+        "high": 66,
+        "low": 34,
+        "rainChance": 100,
+        "precip": 0.642,
+        "wind": 18
+      },
+      "pack": "rain jacket"
     },
     {
       "date": "2026-12-08",
@@ -315,8 +311,17 @@
         "source": "School Menu Connector"
       },
       "breakfast": null,
-      "weather": null,
-      "pack": null
+      "weather": {
+        "code": 3,
+        "label": "Cloudy",
+        "icon": "cloud",
+        "high": 43,
+        "low": 32,
+        "rainChance": 1,
+        "precip": 0,
+        "wind": 11
+      },
+      "pack": "warm coat"
     },
     {
       "date": "2026-12-09",
@@ -432,8 +437,17 @@
         "source": "School Menu Connector"
       },
       "breakfast": null,
-      "weather": null,
-      "pack": null
+      "weather": {
+        "code": 3,
+        "label": "Cloudy",
+        "icon": "cloud",
+        "high": 49,
+        "low": 37,
+        "rainChance": 0,
+        "precip": 0,
+        "wind": 10
+      },
+      "pack": "light jacket"
     },
     {
       "date": "2026-12-10",
@@ -561,8 +575,17 @@
         "source": "School Menu Connector"
       },
       "breakfast": null,
-      "weather": null,
-      "pack": null
+      "weather": {
+        "code": 53,
+        "label": "Drizzle",
+        "icon": "rain",
+        "high": 45,
+        "low": 36,
+        "rainChance": 30,
+        "precip": 0.13,
+        "wind": 10
+      },
+      "pack": "rain jacket · light jacket"
     },
     {
       "date": "2026-12-11",
@@ -702,8 +725,17 @@
         "source": "School Menu Connector"
       },
       "breakfast": null,
-      "weather": null,
-      "pack": null
+      "weather": {
+        "code": 80,
+        "label": "Rain",
+        "icon": "rain",
+        "high": 43,
+        "low": 36,
+        "rainChance": 52,
+        "precip": 0.583,
+        "wind": 14
+      },
+      "pack": "rain jacket · warm coat"
     },
     {
       "date": "2026-12-12",
@@ -715,7 +747,16 @@
       },
       "lunch": null,
       "breakfast": null,
-      "weather": null,
+      "weather": {
+        "code": 3,
+        "label": "Cloudy",
+        "icon": "cloud",
+        "high": 44,
+        "low": 35,
+        "rainChance": 15,
+        "precip": 0,
+        "wind": 15
+      },
       "pack": null
     },
     {
@@ -728,7 +769,16 @@
       },
       "lunch": null,
       "breakfast": null,
-      "weather": null,
+      "weather": {
+        "code": 3,
+        "label": "Cloudy",
+        "icon": "cloud",
+        "high": 47,
+        "low": 32,
+        "rainChance": 3,
+        "precip": 0,
+        "wind": 7
+      },
       "pack": null
     },
     {
@@ -845,8 +895,17 @@
         "source": "School Menu Connector"
       },
       "breakfast": null,
-      "weather": null,
-      "pack": null
+      "weather": {
+        "code": 63,
+        "label": "Rain",
+        "icon": "rain",
+        "high": 58,
+        "low": 42,
+        "rainChance": 54,
+        "precip": 0.524,
+        "wind": 15
+      },
+      "pack": "rain jacket · light jacket"
     },
     {
       "date": "2026-12-15",
@@ -992,8 +1051,17 @@
         "source": "School Menu Connector"
       },
       "breakfast": null,
-      "weather": null,
-      "pack": null
+      "weather": {
+        "code": 81,
+        "label": "Rain",
+        "icon": "rain",
+        "high": 57,
+        "low": 42,
+        "rainChance": 54,
+        "precip": 1.083,
+        "wind": 14
+      },
+      "pack": "rain jacket · light jacket"
     },
     {
       "date": "2026-12-16",
@@ -1109,8 +1177,17 @@
         "source": "School Menu Connector"
       },
       "breakfast": null,
-      "weather": null,
-      "pack": null
+      "weather": {
+        "code": 0,
+        "label": "Clear",
+        "icon": "sun",
+        "high": 49,
+        "low": 39,
+        "rainChance": 20,
+        "precip": 0,
+        "wind": 8
+      },
+      "pack": "light jacket"
     },
     {
       "date": "2026-12-17",
@@ -1232,8 +1309,17 @@
         "source": "School Menu Connector"
       },
       "breakfast": null,
-      "weather": null,
-      "pack": null
+      "weather": {
+        "code": 81,
+        "label": "Rain",
+        "icon": "rain",
+        "high": 52,
+        "low": 40,
+        "rainChance": 28,
+        "precip": 1.205,
+        "wind": 16
+      },
+      "pack": "rain jacket · light jacket"
     },
     {
       "date": "2026-12-18",
@@ -1361,8 +1447,17 @@
         "source": "School Menu Connector"
       },
       "breakfast": null,
-      "weather": null,
-      "pack": null
+      "weather": {
+        "code": 51,
+        "label": "Drizzle",
+        "icon": "rain",
+        "high": 44,
+        "low": 37,
+        "rainChance": 16,
+        "precip": 0.024,
+        "wind": 15
+      },
+      "pack": "warm coat"
     },
     {
       "date": "2026-12-19",
@@ -1374,7 +1469,38 @@
       },
       "lunch": null,
       "breakfast": null,
-      "weather": null,
+      "weather": {
+        "code": 3,
+        "label": "Cloudy",
+        "icon": "cloud",
+        "high": 42,
+        "low": 35,
+        "rainChance": 10,
+        "precip": 0,
+        "wind": 16
+      },
+      "pack": null
+    },
+    {
+      "date": "2026-12-20",
+      "status": {
+        "type": "weekend",
+        "label": "Weekend",
+        "detail": "No school",
+        "dismissal": null
+      },
+      "lunch": null,
+      "breakfast": null,
+      "weather": {
+        "code": 61,
+        "label": "Rain",
+        "icon": "rain",
+        "high": 45,
+        "low": 34,
+        "rainChance": 12,
+        "precip": 0.051,
+        "wind": 6
+      },
       "pack": null
     }
   ],
@@ -1460,7 +1586,5 @@
       "title": "Early release Wednesday — 1:00 PM dismissal"
     }
   ],
-  "warnings": [
-    "Weather is temporarily unavailable."
-  ]
+  "warnings": []
 }
