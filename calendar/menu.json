@@ -6,8 +6,8 @@
   "menuSources": [
     "School Menu Connector"
   ],
-  "lastCheckedAt": "2026-12-08T21:26:33.905Z",
-  "lastSuccessfulAt": "2026-12-08T21:26:33.905Z",
+  "lastCheckedAt": "2026-12-09T16:57:43.833Z",
+  "lastSuccessfulAt": "2026-12-09T16:57:43.833Z",
   "fetchStatus": "ok",
   "error": null,
   "menu": {
@@ -3333,6 +3333,107 @@
           },
           {
             "name": "Seasoned Peas",
+            "category": "Vegetable",
+            "group": "Hot Entree",
+            "allergens": []
+          },
+          {
+            "name": "Sunbutter and Jelly Sandwich",
+            "category": "Deli",
+            "group": "Deli",
+            "allergens": []
+          },
+          {
+            "name": "Baby Carrots",
+            "category": "Vegetable",
+            "group": "Deli",
+            "allergens": []
+          },
+          {
+            "name": "Assorted Fruit",
+            "category": "Fruit",
+            "group": "Shared Items (Milk, Fruit, Veg, Dessert)",
+            "allergens": []
+          },
+          {
+            "name": "1% White Milk",
+            "category": "Milk",
+            "group": "Shared Items (Milk, Fruit, Veg, Dessert)",
+            "allergens": []
+          },
+          {
+            "name": "Skim Milk",
+            "category": "Milk",
+            "group": "Shared Items (Milk, Fruit, Veg, Dessert)",
+            "allergens": []
+          },
+          {
+            "name": "Chocolate Milk",
+            "category": "Milk",
+            "group": "Shared Items (Milk, Fruit, Veg, Dessert)",
+            "allergens": []
+          },
+          {
+            "name": "Assorted Fresh Cut Vegetables",
+            "category": "Vegetable",
+            "group": "Shared Items (Milk, Fruit, Veg, Dessert)",
+            "allergens": []
+          }
+        ],
+        "source": "School Menu Connector"
+      }
+    },
+    "2026-12-22": {
+      "lunch": {
+        "entrees": [
+          {
+            "name": "Cheeseburger on a Bun",
+            "category": "Hot Sandwich",
+            "group": "Hot Entree",
+            "allergens": []
+          },
+          {
+            "name": "Hamburger on a Bun",
+            "category": "Hot Sandwich",
+            "group": "Hot Entree",
+            "allergens": []
+          },
+          {
+            "name": "Black Bean Burger on a Bun",
+            "category": "Hot Sandwich",
+            "group": "Hot Entree",
+            "allergens": []
+          }
+        ],
+        "sides": [
+          {
+            "name": "French Fries Oven Baked",
+            "category": "Vegetable",
+            "group": "Hot Entree",
+            "allergens": []
+          }
+        ],
+        "all": [
+          {
+            "name": "Cheeseburger on a Bun",
+            "category": "Hot Sandwich",
+            "group": "Hot Entree",
+            "allergens": []
+          },
+          {
+            "name": "Hamburger on a Bun",
+            "category": "Hot Sandwich",
+            "group": "Hot Entree",
+            "allergens": []
+          },
+          {
+            "name": "Black Bean Burger on a Bun",
+            "category": "Hot Sandwich",
+            "group": "Hot Entree",
+            "allergens": []
+          },
+          {
+            "name": "French Fries Oven Baked",
             "category": "Vegetable",
             "group": "Hot Entree",
             "allergens": []
