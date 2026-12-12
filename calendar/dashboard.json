@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-12T02:34:46.334Z",
+  "generatedAt": "2026-12-12T18:29:40.103Z",
   "school": {
     "name": "West Somerville Neighborhood School",
     "shortName": "WSNS",
@@ -18,156 +18,6 @@
   },
   "days": [
     {
-      "date": "2026-12-11",
-      "status": {
-        "type": "regular",
-        "label": "Regular school day",
-        "detail": "8:10 AM–2:35 PM",
-        "dismissal": "2:35 PM"
-      },
-      "lunch": {
-        "entrees": [
-          {
-            "name": "Pasta with Meat Sauce",
-            "category": "Hot Entree",
-            "group": "Hot Entree",
-            "allergens": []
-          },
-          {
-            "name": "Penne Pasta with Tomato Sauce",
-            "category": "Hot Entree",
-            "group": "Hot Entree",
-            "allergens": []
-          }
-        ],
-        "sides": [
-          {
-            "name": "Fresh Baked  Cheesy Garlic Bread",
-            "category": "Side",
-            "group": "Hot Entree",
-            "allergens": []
-          },
-          {
-            "name": "Mixed Vegetables",
-            "category": "Vegetable",
-            "group": "Hot Entree",
-            "allergens": []
-          }
-        ],
-        "all": [
-          {
-            "name": "Pasta with Meat Sauce",
-            "category": "Hot Entree",
-            "group": "Hot Entree",
-            "allergens": []
-          },
-          {
-            "name": "Penne Pasta with Tomato Sauce",
-            "category": "Hot Entree",
-            "group": "Hot Entree",
-            "allergens": []
-          },
-          {
-            "name": "Fresh Baked  Cheesy Garlic Bread",
-            "category": "Side",
-            "group": "Hot Entree",
-            "allergens": []
-          },
-          {
-            "name": "Mixed Vegetables",
-            "category": "Vegetable",
-            "group": "Hot Entree",
-            "allergens": []
-          },
-          {
-            "name": "Soft Pretzel with Cheese Sauce",
-            "category": "Deli",
-            "group": "Deli",
-            "allergens": []
-          },
-          {
-            "name": "Power Pack: Sunbutter, Teddy Grahams, Veggie, Fruit",
-            "category": "Deli",
-            "group": "Deli",
-            "allergens": []
-          },
-          {
-            "name": "Grab and Go Salad",
-            "category": "Grab and Go Salad",
-            "group": "Grab & Go Salad",
-            "allergens": []
-          },
-          {
-            "name": "Assorted Bean and Hummus Proteins",
-            "category": "Grab and Go Salad",
-            "group": "Grab & Go Salad",
-            "allergens": []
-          },
-          {
-            "name": "Assorted Egg and Cheese Proteins",
-            "category": "Grab and Go Salad",
-            "group": "Grab & Go Salad",
-            "allergens": []
-          },
-          {
-            "name": "Teriyaki Chicken for Salad",
-            "category": "Grab and Go Salad",
-            "group": "Grab & Go Salad",
-            "allergens": []
-          },
-          {
-            "name": "Pita Bread",
-            "category": "Side",
-            "group": "Grab & Go Salad",
-            "allergens": []
-          },
-          {
-            "name": "Assorted Fruit",
-            "category": "Fruit",
-            "group": "Shared Items (Milk, Fruit, Veg, Dessert)",
-            "allergens": []
-          },
-          {
-            "name": "Assorted Fresh Cut Vegetables",
-            "category": "Vegetable",
-            "group": "Shared Items (Milk, Fruit, Veg, Dessert)",
-            "allergens": []
-          },
-          {
-            "name": "1% White Milk",
-            "category": "Milk",
-            "group": "Shared Items (Milk, Fruit, Veg, Dessert)",
-            "allergens": []
-          },
-          {
-            "name": "Skim Milk",
-            "category": "Milk",
-            "group": "Shared Items (Milk, Fruit, Veg, Dessert)",
-            "allergens": []
-          },
-          {
-            "name": "Chocolate Milk",
-            "category": "Milk",
-            "group": "Shared Items (Milk, Fruit, Veg, Dessert)",
-            "allergens": []
-          }
-        ],
-        "source": "School Menu Connector"
-      },
-      "breakfast": null,
-      "weather": {
-        "code": 3,
-        "label": "Cloudy",
-        "icon": "cloud",
-        "high": 45,
-        "low": 32,
-        "rainChance": 2,
-        "precip": 0,
-        "wind": 10
-      },
-      "pack": "light jacket"
-    },
-    {
       "date": "2026-12-12",
       "status": {
         "type": "weekend",
@@ -178,14 +28,14 @@
       "lunch": null,
       "breakfast": null,
       "weather": {
-        "code": 2,
-        "label": "Partly cloudy",
-        "icon": "partly",
-        "high": 45,
-        "low": 31,
+        "code": 3,
+        "label": "Cloudy",
+        "icon": "cloud",
+        "high": 47,
+        "low": 32,
         "rainChance": 1,
         "precip": 0,
-        "wind": 11
+        "wind": 10
       },
       "pack": null
     },
@@ -203,9 +53,9 @@
         "code": 3,
         "label": "Cloudy",
         "icon": "cloud",
-        "high": 51,
+        "high": 50,
         "low": 31,
-        "rainChance": 2,
+        "rainChance": 3,
         "precip": 0,
         "wind": 10
       },
@@ -326,16 +176,16 @@
       },
       "breakfast": null,
       "weather": {
-        "code": 80,
+        "code": 81,
         "label": "Rain",
         "icon": "rain",
         "high": 61,
-        "low": 45,
-        "rainChance": 96,
-        "precip": 0.409,
-        "wind": 21
+        "low": 37,
+        "rainChance": 98,
+        "precip": 0.307,
+        "wind": 22
       },
-      "pack": "rain jacket · light jacket"
+      "pack": "rain jacket · light jacket · windy"
     },
     {
       "date": "2026-12-15",
@@ -482,14 +332,14 @@
       },
       "breakfast": null,
       "weather": {
-        "code": 55,
-        "label": "Drizzle",
+        "code": 61,
+        "label": "Rain",
         "icon": "rain",
         "high": 63,
-        "low": 50,
-        "rainChance": 96,
-        "precip": 0.079,
-        "wind": 24
+        "low": 51,
+        "rainChance": 98,
+        "precip": 0.161,
+        "wind": 22
       },
       "pack": "rain jacket · windy"
     },
@@ -611,11 +461,11 @@
         "code": 55,
         "label": "Drizzle",
         "icon": "rain",
-        "high": 50,
-        "low": 38,
-        "rainChance": 34,
-        "precip": 0.15,
-        "wind": 12
+        "high": 51,
+        "low": 35,
+        "rainChance": 46,
+        "precip": 0.177,
+        "wind": 11
       },
       "pack": "rain jacket · light jacket"
     },
@@ -740,14 +590,14 @@
       },
       "breakfast": null,
       "weather": {
-        "code": 3,
-        "label": "Cloudy",
-        "icon": "cloud",
+        "code": 0,
+        "label": "Clear",
+        "icon": "sun",
         "high": 43,
-        "low": 36,
-        "rainChance": 13,
+        "low": 34,
+        "rainChance": 9,
         "precip": 0,
-        "wind": 9
+        "wind": 11
       },
       "pack": "warm coat"
     },
@@ -878,16 +728,16 @@
       },
       "breakfast": null,
       "weather": {
-        "code": 51,
+        "code": 53,
         "label": "Drizzle",
         "icon": "rain",
-        "high": 41,
-        "low": 36,
-        "rainChance": 29,
-        "precip": 0.047,
-        "wind": 7
+        "high": 40,
+        "low": 35,
+        "rainChance": 28,
+        "precip": 0.26,
+        "wind": 9
       },
-      "pack": "warm coat"
+      "pack": "rain jacket · warm coat"
     },
     {
       "date": "2026-12-19",
@@ -900,14 +750,14 @@
       "lunch": null,
       "breakfast": null,
       "weather": {
-        "code": 2,
-        "label": "Partly cloudy",
-        "icon": "partly",
-        "high": 43,
+        "code": 3,
+        "label": "Cloudy",
+        "icon": "cloud",
+        "high": 44,
         "low": 35,
-        "rainChance": 16,
+        "rainChance": 17,
         "precip": 0,
-        "wind": 8
+        "wind": 9
       },
       "pack": null
     },
@@ -925,9 +775,9 @@
         "code": 3,
         "label": "Cloudy",
         "icon": "cloud",
-        "high": 47,
-        "low": 34,
-        "rainChance": 11,
+        "high": 45,
+        "low": 33,
+        "rainChance": 14,
         "precip": 0,
         "wind": 7
       },
@@ -1045,13 +895,13 @@
         "code": 81,
         "label": "Rain",
         "icon": "rain",
-        "high": 53,
-        "low": 44,
-        "rainChance": 17,
-        "precip": 1.335,
-        "wind": 17
+        "high": 54,
+        "low": 37,
+        "rainChance": 21,
+        "precip": 1.535,
+        "wind": 27
       },
-      "pack": "rain jacket · light jacket"
+      "pack": "rain jacket · light jacket · windy"
     },
     {
       "date": "2026-12-22",
@@ -1165,11 +1015,11 @@
         "code": 51,
         "label": "Drizzle",
         "icon": "rain",
-        "high": 45,
-        "low": 38,
-        "rainChance": 32,
-        "precip": 0.059,
-        "wind": 17
+        "high": 48,
+        "low": 40,
+        "rainChance": 21,
+        "precip": 0.012,
+        "wind": 18
       },
       "pack": "light jacket"
     },
@@ -1255,11 +1105,11 @@
         "code": 3,
         "label": "Cloudy",
         "icon": "cloud",
-        "high": 48,
-        "low": 37,
-        "rainChance": 30,
+        "high": 45,
+        "low": 36,
+        "rainChance": 17,
         "precip": 0,
-        "wind": 15
+        "wind": 14
       },
       "pack": "light jacket"
     },
@@ -1277,11 +1127,33 @@
         "code": 3,
         "label": "Cloudy",
         "icon": "cloud",
-        "high": 47,
+        "high": 45,
         "low": 38,
-        "rainChance": 19,
+        "rainChance": 13,
         "precip": 0,
-        "wind": 14
+        "wind": 12
+      },
+      "pack": null
+    },
+    {
+      "date": "2026-12-25",
+      "status": {
+        "type": "closed",
+        "label": "No school",
+        "detail": "No school — Winter recess",
+        "dismissal": null
+      },
+      "lunch": null,
+      "breakfast": null,
+      "weather": {
+        "code": 73,
+        "label": "Snow",
+        "icon": "snow",
+        "high": 38,
+        "low": 30,
+        "rainChance": 19,
+        "precip": 0.791,
+        "wind": 11
       },
       "pack": null
     }
