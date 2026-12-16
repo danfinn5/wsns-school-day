@@ -6,8 +6,8 @@
   "menuSources": [
     "School Menu Connector"
   ],
-  "lastCheckedAt": "2026-12-16T09:31:35.712Z",
-  "lastSuccessfulAt": "2026-12-16T09:31:35.712Z",
+  "lastCheckedAt": "2026-12-16T22:39:40.601Z",
+  "lastSuccessfulAt": "2026-12-16T22:39:40.601Z",
   "fetchStatus": "ok",
   "error": null,
   "menu": {
@@ -3356,6 +3356,12 @@
             "allergens": []
           },
           {
+            "name": "Assorted Fresh Cut Vegetables",
+            "category": "Vegetable",
+            "group": "Shared Items (Milk, Fruit, Veg, Dessert)",
+            "allergens": []
+          },
+          {
             "name": "1% White Milk",
             "category": "Milk",
             "group": "Shared Items (Milk, Fruit, Veg, Dessert)",
@@ -3370,12 +3376,6 @@
           {
             "name": "Chocolate Milk",
             "category": "Milk",
-            "group": "Shared Items (Milk, Fruit, Veg, Dessert)",
-            "allergens": []
-          },
-          {
-            "name": "Assorted Fresh Cut Vegetables",
-            "category": "Vegetable",
             "group": "Shared Items (Milk, Fruit, Veg, Dessert)",
             "allergens": []
           }
