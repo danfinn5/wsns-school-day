@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T22:39:41.035Z",
+  "generatedAt": "2026-12-22T10:26:46.443Z",
   "school": {
     "name": "West Somerville Neighborhood School",
     "shortName": "WSNS",
@@ -17,126 +17,6 @@
     "school": "https://somerville.k12.ma.us/schools/west-somerville-neighborhood-school-pk%E2%80%938"
   },
   "days": [
-    {
-      "date": "2026-12-21",
-      "status": {
-        "type": "regular",
-        "label": "Regular school day",
-        "detail": "8:10 AM–2:35 PM",
-        "dismissal": "2:35 PM"
-      },
-      "lunch": {
-        "entrees": [
-          {
-            "name": "General Tso Chicken",
-            "category": "Hot Entree",
-            "group": "Hot Entree",
-            "allergens": []
-          },
-          {
-            "name": "General Tso Tofu",
-            "category": "Hot Entree",
-            "group": "Hot Entree",
-            "allergens": []
-          }
-        ],
-        "sides": [
-          {
-            "name": "White Rice",
-            "category": "Side",
-            "group": "Hot Entree",
-            "allergens": []
-          },
-          {
-            "name": "Seasoned Peas",
-            "category": "Vegetable",
-            "group": "Hot Entree",
-            "allergens": []
-          }
-        ],
-        "all": [
-          {
-            "name": "General Tso Chicken",
-            "category": "Hot Entree",
-            "group": "Hot Entree",
-            "allergens": []
-          },
-          {
-            "name": "General Tso Tofu",
-            "category": "Hot Entree",
-            "group": "Hot Entree",
-            "allergens": []
-          },
-          {
-            "name": "White Rice",
-            "category": "Side",
-            "group": "Hot Entree",
-            "allergens": []
-          },
-          {
-            "name": "Seasoned Peas",
-            "category": "Vegetable",
-            "group": "Hot Entree",
-            "allergens": []
-          },
-          {
-            "name": "Sunbutter and Jelly Sandwich",
-            "category": "Deli",
-            "group": "Deli",
-            "allergens": []
-          },
-          {
-            "name": "Baby Carrots",
-            "category": "Vegetable",
-            "group": "Deli",
-            "allergens": []
-          },
-          {
-            "name": "Assorted Fruit",
-            "category": "Fruit",
-            "group": "Shared Items (Milk, Fruit, Veg, Dessert)",
-            "allergens": []
-          },
-          {
-            "name": "1% White Milk",
-            "category": "Milk",
-            "group": "Shared Items (Milk, Fruit, Veg, Dessert)",
-            "allergens": []
-          },
-          {
-            "name": "Skim Milk",
-            "category": "Milk",
-            "group": "Shared Items (Milk, Fruit, Veg, Dessert)",
-            "allergens": []
-          },
-          {
-            "name": "Chocolate Milk",
-            "category": "Milk",
-            "group": "Shared Items (Milk, Fruit, Veg, Dessert)",
-            "allergens": []
-          },
-          {
-            "name": "Assorted Fresh Cut Vegetables",
-            "category": "Vegetable",
-            "group": "Shared Items (Milk, Fruit, Veg, Dessert)",
-            "allergens": []
-          }
-        ],
-        "source": "School Menu Connector"
-      },
-      "breakfast": null,
-      "weather": {
-        "code": 53,
-        "label": "Drizzle",
-        "icon": "rain",
-        "high": 47,
-        "low": 30,
-        "rainChance": 68,
-        "precip": 0.043,
-        "wind": 21
-      },
-      "pack": "rain jacket · light jacket"
-    },
     {
       "date": "2026-12-22",
       "status": {
@@ -249,11 +129,11 @@
         "code": 3,
         "label": "Cloudy",
         "icon": "cloud",
-        "high": 41,
-        "low": 27,
+        "high": 44,
+        "low": 29,
         "rainChance": 2,
         "precip": 0,
-        "wind": 8
+        "wind": 9
       },
       "pack": "warm coat"
     },
@@ -339,11 +219,11 @@
         "code": 3,
         "label": "Cloudy",
         "icon": "cloud",
-        "high": 50,
+        "high": 53,
         "low": 31,
-        "rainChance": 9,
+        "rainChance": 3,
         "precip": 0,
-        "wind": 9
+        "wind": 10
       },
       "pack": "light jacket"
     },
@@ -361,11 +241,11 @@
         "code": 63,
         "label": "Rain",
         "icon": "rain",
-        "high": 60,
-        "low": 50,
+        "high": 62,
+        "low": 52,
         "rainChance": 100,
-        "precip": 1.815,
-        "wind": 22
+        "precip": 1.744,
+        "wind": 24
       },
       "pack": null
     },
@@ -383,11 +263,11 @@
         "code": 81,
         "label": "Rain",
         "icon": "rain",
-        "high": 60,
-        "low": 35,
-        "rainChance": 97,
-        "precip": 0.98,
-        "wind": 17
+        "high": 62,
+        "low": 34,
+        "rainChance": 100,
+        "precip": 1.374,
+        "wind": 18
       },
       "pack": null
     },
@@ -406,10 +286,10 @@
         "label": "Cloudy",
         "icon": "cloud",
         "high": 48,
-        "low": 35,
-        "rainChance": 2,
+        "low": 34,
+        "rainChance": 1,
         "precip": 0,
-        "wind": 13
+        "wind": 14
       },
       "pack": null
     },
@@ -424,14 +304,14 @@
       "lunch": null,
       "breakfast": null,
       "weather": {
-        "code": 3,
-        "label": "Cloudy",
-        "icon": "cloud",
-        "high": 49,
+        "code": 51,
+        "label": "Drizzle",
+        "icon": "rain",
+        "high": 47,
         "low": 40,
-        "rainChance": 30,
-        "precip": 0,
-        "wind": 11
+        "rainChance": 36,
+        "precip": 0.004,
+        "wind": 7
       },
       "pack": null
     },
@@ -446,14 +326,14 @@
       "lunch": null,
       "breakfast": null,
       "weather": {
-        "code": 3,
-        "label": "Cloudy",
-        "icon": "cloud",
-        "high": 49,
-        "low": 36,
-        "rainChance": 46,
-        "precip": 0,
-        "wind": 8
+        "code": 51,
+        "label": "Drizzle",
+        "icon": "rain",
+        "high": 45,
+        "low": 37,
+        "rainChance": 43,
+        "precip": 0.008,
+        "wind": 11
       },
       "pack": null
     },
@@ -468,14 +348,14 @@
       "lunch": null,
       "breakfast": null,
       "weather": {
-        "code": 61,
-        "label": "Rain",
-        "icon": "rain",
-        "high": 53,
-        "low": 37,
+        "code": 73,
+        "label": "Snow",
+        "icon": "snow",
+        "high": 42,
+        "low": 34,
         "rainChance": 31,
-        "precip": 0.295,
-        "wind": 17
+        "precip": 0.146,
+        "wind": 13
       },
       "pack": null
     },
@@ -490,14 +370,14 @@
       "lunch": null,
       "breakfast": null,
       "weather": {
-        "code": 1,
-        "label": "Partly cloudy",
-        "icon": "partly",
-        "high": 37,
-        "low": 30,
-        "rainChance": 15,
-        "precip": 0,
-        "wind": 15
+        "code": 75,
+        "label": "Snow",
+        "icon": "snow",
+        "high": 39,
+        "low": 31,
+        "rainChance": 16,
+        "precip": 1.39,
+        "wind": 14
       },
       "pack": null
     },
@@ -517,9 +397,9 @@
         "icon": "cloud",
         "high": 36,
         "low": 30,
-        "rainChance": 8,
+        "rainChance": 6,
         "precip": 0,
-        "wind": 8
+        "wind": 6
       },
       "pack": null
     },
@@ -534,14 +414,14 @@
       "lunch": null,
       "breakfast": null,
       "weather": {
-        "code": 2,
-        "label": "Partly cloudy",
-        "icon": "partly",
-        "high": 33,
-        "low": 27,
-        "rainChance": 15,
+        "code": 3,
+        "label": "Cloudy",
+        "icon": "cloud",
+        "high": 38,
+        "low": 31,
+        "rainChance": 18,
         "precip": 0,
-        "wind": 10
+        "wind": 4
       },
       "pack": null
     },
@@ -559,11 +439,11 @@
         "code": 3,
         "label": "Cloudy",
         "icon": "cloud",
-        "high": 34,
-        "low": 27,
-        "rainChance": 35,
+        "high": 41,
+        "low": 32,
+        "rainChance": 26,
         "precip": 0,
-        "wind": 6
+        "wind": 3
       },
       "pack": null
     },
@@ -578,14 +458,36 @@
       "lunch": null,
       "breakfast": null,
       "weather": {
-        "code": 71,
-        "label": "Snow",
-        "icon": "snow",
-        "high": 37,
-        "low": 30,
-        "rainChance": 39,
-        "precip": 0.319,
-        "wind": 14
+        "code": 3,
+        "label": "Cloudy",
+        "icon": "cloud",
+        "high": 41,
+        "low": 32,
+        "rainChance": 26,
+        "precip": 0,
+        "wind": 3
+      },
+      "pack": null
+    },
+    {
+      "date": "2027-01-04",
+      "status": {
+        "type": "closed",
+        "label": "No school",
+        "detail": "No school — Educator professional development",
+        "dismissal": null
+      },
+      "lunch": null,
+      "breakfast": null,
+      "weather": {
+        "code": 63,
+        "label": "Rain",
+        "icon": "rain",
+        "high": 46,
+        "low": 36,
+        "rainChance": 25,
+        "precip": 0.398,
+        "wind": 15
       },
       "pack": null
     }
