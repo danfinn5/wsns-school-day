@@ -508,5 +508,10 @@
     "hash": "fa7a92f71ee1f3472dd025efd42dc5bccbf46e5857273bdf293ee7aea06c0c20",
     "sequence": 1,
     "lastModified": "20261226T101459Z"
+  },
+  "schoolday-2027-01-11@wsns-school-day": {
+    "hash": "b08ee35345eac9f0fc018503285644d06f5243797cfa069fab409424c3759340",
+    "sequence": 1,
+    "lastModified": "20261229T111647Z"
   }
 }
