@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T21:51:41.595Z",
+  "generatedAt": "2026-12-30T10:54:37.527Z",
   "school": {
     "name": "West Somerville Neighborhood School",
     "shortName": "WSNS",
@@ -18,28 +18,6 @@
   },
   "days": [
     {
-      "date": "2026-12-29",
-      "status": {
-        "type": "closed",
-        "label": "No school",
-        "detail": "No school — Winter recess",
-        "dismissal": null
-      },
-      "lunch": null,
-      "breakfast": null,
-      "weather": {
-        "code": 63,
-        "label": "Rain",
-        "icon": "rain",
-        "high": 50,
-        "low": 32,
-        "rainChance": 87,
-        "precip": 0.201,
-        "wind": 15
-      },
-      "pack": null
-    },
-    {
       "date": "2026-12-30",
       "status": {
         "type": "closed",
@@ -50,14 +28,14 @@
       "lunch": null,
       "breakfast": null,
       "weather": {
-        "code": 73,
-        "label": "Snow",
-        "icon": "snow",
-        "high": 35,
+        "code": 3,
+        "label": "Cloudy",
+        "icon": "cloud",
+        "high": 36,
         "low": 31,
-        "rainChance": 24,
-        "precip": 0.091,
-        "wind": 13
+        "rainChance": 9,
+        "precip": 0,
+        "wind": 12
       },
       "pack": null
     },
@@ -75,11 +53,11 @@
         "code": 3,
         "label": "Cloudy",
         "icon": "cloud",
-        "high": 41,
+        "high": 38,
         "low": 31,
         "rainChance": 0,
         "precip": 0,
-        "wind": 9
+        "wind": 10
       },
       "pack": null
     },
@@ -98,8 +76,8 @@
         "label": "Cloudy",
         "icon": "cloud",
         "high": 45,
-        "low": 33,
-        "rainChance": 2,
+        "low": 32,
+        "rainChance": 1,
         "precip": 0,
         "wind": 4
       },
@@ -116,14 +94,14 @@
       "lunch": null,
       "breakfast": null,
       "weather": {
-        "code": 75,
+        "code": 73,
         "label": "Snow",
         "icon": "snow",
-        "high": 36,
-        "low": 31,
-        "rainChance": 26,
-        "precip": 0.425,
-        "wind": 16
+        "high": 38,
+        "low": 33,
+        "rainChance": 36,
+        "precip": 0.768,
+        "wind": 14
       },
       "pack": null
     },
@@ -138,13 +116,13 @@
       "lunch": null,
       "breakfast": null,
       "weather": {
-        "code": 75,
+        "code": 73,
         "label": "Snow",
         "icon": "snow",
-        "high": 35,
-        "low": 27,
+        "high": 37,
+        "low": 29,
         "rainChance": 24,
-        "precip": 0.051,
+        "precip": 0.012,
         "wind": 14
       },
       "pack": null
@@ -164,10 +142,10 @@
         "label": "Clear",
         "icon": "sun",
         "high": 34,
-        "low": 27,
-        "rainChance": 7,
+        "low": 28,
+        "rainChance": 2,
         "precip": 0,
-        "wind": 10
+        "wind": 8
       },
       "pack": null
     },
@@ -289,9 +267,9 @@
         "code": 3,
         "label": "Cloudy",
         "icon": "cloud",
-        "high": 35,
-        "low": 26,
-        "rainChance": 16,
+        "high": 36,
+        "low": 29,
+        "rainChance": 11,
         "precip": 0,
         "wind": 5
       },
@@ -412,16 +390,16 @@
       },
       "breakfast": null,
       "weather": {
-        "code": 3,
-        "label": "Cloudy",
-        "icon": "cloud",
+        "code": 71,
+        "label": "Snow",
+        "icon": "snow",
         "high": 39,
-        "low": 30,
-        "rainChance": 20,
-        "precip": 0,
-        "wind": 5
+        "low": 35,
+        "rainChance": 14,
+        "precip": 0.618,
+        "wind": 8
       },
-      "pack": "warm coat"
+      "pack": "rain jacket · warm coat"
     },
     {
       "date": "2027-01-07",
@@ -567,16 +545,16 @@
       },
       "breakfast": null,
       "weather": {
-        "code": 53,
-        "label": "Drizzle",
-        "icon": "rain",
-        "high": 48,
-        "low": 32,
-        "rainChance": 33,
-        "precip": 0.126,
+        "code": 71,
+        "label": "Snow",
+        "icon": "snow",
+        "high": 35,
+        "low": 33,
+        "rainChance": 39,
+        "precip": 0.185,
         "wind": 9
       },
-      "pack": "rain jacket · light jacket"
+      "pack": "rain jacket · warm coat"
     },
     {
       "date": "2027-01-08",
@@ -717,16 +695,16 @@
       },
       "breakfast": null,
       "weather": {
-        "code": 53,
+        "code": 51,
         "label": "Drizzle",
         "icon": "rain",
-        "high": 47,
-        "low": 43,
-        "rainChance": 41,
-        "precip": 0.079,
-        "wind": 7
+        "high": 36,
+        "low": 34,
+        "rainChance": 44,
+        "precip": 0.047,
+        "wind": 8
       },
-      "pack": "light jacket"
+      "pack": "warm coat"
     },
     {
       "date": "2027-01-09",
@@ -739,14 +717,14 @@
       "lunch": null,
       "breakfast": null,
       "weather": {
-        "code": 51,
-        "label": "Drizzle",
-        "icon": "rain",
-        "high": 45,
-        "low": 44,
-        "rainChance": 36,
-        "precip": 0.031,
-        "wind": 10
+        "code": 3,
+        "label": "Cloudy",
+        "icon": "cloud",
+        "high": 44,
+        "low": 34,
+        "rainChance": 32,
+        "precip": 0,
+        "wind": 4
       },
       "pack": null
     },
@@ -761,13 +739,13 @@
       "lunch": null,
       "breakfast": null,
       "weather": {
-        "code": 51,
+        "code": 53,
         "label": "Drizzle",
         "icon": "rain",
-        "high": 50,
-        "low": 45,
-        "rainChance": 27,
-        "precip": 0.004,
+        "high": 47,
+        "low": 38,
+        "rainChance": 16,
+        "precip": 0.035,
         "wind": 9
       },
       "pack": null
@@ -899,24 +877,145 @@
       },
       "breakfast": null,
       "weather": {
-        "code": 51,
-        "label": "Drizzle",
+        "code": 63,
+        "label": "Rain",
         "icon": "rain",
         "high": 46,
-        "low": 45,
-        "rainChance": 43,
-        "precip": 0.02,
-        "wind": 8
+        "low": 41,
+        "rainChance": 36,
+        "precip": 0.555,
+        "wind": 10
       },
-      "pack": "light jacket"
+      "pack": "rain jacket · light jacket"
+    },
+    {
+      "date": "2027-01-12",
+      "status": {
+        "type": "regular",
+        "label": "Regular school day",
+        "detail": "8:10 AM–2:35 PM",
+        "dismissal": "2:35 PM"
+      },
+      "lunch": {
+        "entrees": [
+          {
+            "name": "Pulled Chicken BBQ Sandwich",
+            "category": "Hot Entree",
+            "group": "Hot Entree",
+            "allergens": []
+          }
+        ],
+        "sides": [
+          {
+            "name": "Sweet Potato Fries",
+            "category": "Vegetable",
+            "group": "Hot Entree",
+            "allergens": []
+          }
+        ],
+        "all": [
+          {
+            "name": "Pulled Chicken BBQ Sandwich",
+            "category": "Hot Entree",
+            "group": "Hot Entree",
+            "allergens": []
+          },
+          {
+            "name": "Sweet Potato Fries",
+            "category": "Vegetable",
+            "group": "Hot Entree",
+            "allergens": []
+          },
+          {
+            "name": "Soft Pretzel with Cheese Sauce",
+            "category": "Deli",
+            "group": "Deli",
+            "allergens": []
+          },
+          {
+            "name": "Power Pack: Tuna, Crackers, Veggie, Fruit",
+            "category": "Deli",
+            "group": "Deli",
+            "allergens": []
+          },
+          {
+            "name": "Grab and Go Salad",
+            "category": "Grab and Go Salad",
+            "group": "Grab & Go Salad",
+            "allergens": []
+          },
+          {
+            "name": "Assorted Bean and Hummus Proteins",
+            "category": "Grab and Go Salad",
+            "group": "Grab & Go Salad",
+            "allergens": []
+          },
+          {
+            "name": "Assorted Egg and Cheese Proteins",
+            "category": "Grab and Go Salad",
+            "group": "Grab & Go Salad",
+            "allergens": []
+          },
+          {
+            "name": "Grilled Chicken Breast",
+            "category": "Grab and Go Salad",
+            "group": "Grab & Go Salad",
+            "allergens": []
+          },
+          {
+            "name": "Pita Bread",
+            "category": "Side",
+            "group": "Grab & Go Salad",
+            "allergens": []
+          },
+          {
+            "name": "Assorted Fruit",
+            "category": "Fruit",
+            "group": "Shared Items (Milk, Fruit, Veg, Dessert)",
+            "allergens": []
+          },
+          {
+            "name": "1% White Milk",
+            "category": "Milk",
+            "group": "Shared Items (Milk, Fruit, Veg, Dessert)",
+            "allergens": []
+          },
+          {
+            "name": "Skim Milk",
+            "category": "Milk",
+            "group": "Shared Items (Milk, Fruit, Veg, Dessert)",
+            "allergens": []
+          },
+          {
+            "name": "Chocolate Milk",
+            "category": "Milk",
+            "group": "Shared Items (Milk, Fruit, Veg, Dessert)",
+            "allergens": []
+          },
+          {
+            "name": "Assorted Fresh Cut Vegetables",
+            "category": "Vegetable",
+            "group": "Shared Items (Milk, Fruit, Veg, Dessert)",
+            "allergens": []
+          }
+        ],
+        "source": "School Menu Connector"
+      },
+      "breakfast": null,
+      "weather": {
+        "code": 55,
+        "label": "Drizzle",
+        "icon": "rain",
+        "high": 48,
+        "low": 40,
+        "rainChance": 35,
+        "precip": 0.354,
+        "wind": 15
+      },
+      "pack": "rain jacket · light jacket"
     }
   ],
   "upcoming": [
-    {
-      "date": "2026-12-29",
-      "type": "closed",
-      "title": "No school — Winter recess"
-    },
     {
       "date": "2026-12-30",
       "type": "closed",
@@ -989,6 +1088,11 @@
     },
     {
       "date": "2027-02-18",
+      "type": "closed",
+      "title": "No school — February vacation"
+    },
+    {
+      "date": "2027-02-19",
       "type": "closed",
       "title": "No school — February vacation"
     }
