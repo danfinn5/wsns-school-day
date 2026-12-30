@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T10:54:37.527Z",
+  "generatedAt": "2026-12-30T21:27:33.754Z",
   "school": {
     "name": "West Somerville Neighborhood School",
     "shortName": "WSNS",
@@ -28,14 +28,14 @@
       "lunch": null,
       "breakfast": null,
       "weather": {
-        "code": 3,
-        "label": "Cloudy",
-        "icon": "cloud",
+        "code": 73,
+        "label": "Snow",
+        "icon": "snow",
         "high": 36,
         "low": 31,
-        "rainChance": 9,
-        "precip": 0,
-        "wind": 12
+        "rainChance": 10,
+        "precip": 0.016,
+        "wind": 13
       },
       "pack": null
     },
@@ -55,7 +55,7 @@
         "icon": "cloud",
         "high": 38,
         "low": 31,
-        "rainChance": 0,
+        "rainChance": 1,
         "precip": 0,
         "wind": 10
       },
@@ -75,11 +75,11 @@
         "code": 3,
         "label": "Cloudy",
         "icon": "cloud",
-        "high": 45,
-        "low": 32,
+        "high": 44,
+        "low": 31,
         "rainChance": 1,
         "precip": 0,
-        "wind": 4
+        "wind": 5
       },
       "pack": null
     },
@@ -98,10 +98,10 @@
         "label": "Snow",
         "icon": "snow",
         "high": 38,
-        "low": 33,
-        "rainChance": 36,
-        "precip": 0.768,
-        "wind": 14
+        "low": 32,
+        "rainChance": 45,
+        "precip": 0.039,
+        "wind": 10
       },
       "pack": null
     },
@@ -116,14 +116,14 @@
       "lunch": null,
       "breakfast": null,
       "weather": {
-        "code": 73,
-        "label": "Snow",
-        "icon": "snow",
-        "high": 37,
-        "low": 29,
-        "rainChance": 24,
-        "precip": 0.012,
-        "wind": 14
+        "code": 2,
+        "label": "Partly cloudy",
+        "icon": "partly",
+        "high": 39,
+        "low": 30,
+        "rainChance": 19,
+        "precip": 0,
+        "wind": 10
       },
       "pack": null
     },
@@ -138,14 +138,14 @@
       "lunch": null,
       "breakfast": null,
       "weather": {
-        "code": 0,
-        "label": "Clear",
-        "icon": "sun",
-        "high": 34,
+        "code": 3,
+        "label": "Cloudy",
+        "icon": "cloud",
+        "high": 36,
         "low": 28,
-        "rainChance": 2,
+        "rainChance": 1,
         "precip": 0,
-        "wind": 8
+        "wind": 12
       },
       "pack": null
     },
@@ -264,14 +264,14 @@
       },
       "breakfast": null,
       "weather": {
-        "code": 3,
-        "label": "Cloudy",
-        "icon": "cloud",
-        "high": 36,
+        "code": 1,
+        "label": "Partly cloudy",
+        "icon": "partly",
+        "high": 38,
         "low": 29,
-        "rainChance": 11,
+        "rainChance": 5,
         "precip": 0,
-        "wind": 5
+        "wind": 8
       },
       "pack": "warm coat"
     },
@@ -390,16 +390,16 @@
       },
       "breakfast": null,
       "weather": {
-        "code": 71,
-        "label": "Snow",
-        "icon": "snow",
-        "high": 39,
-        "low": 35,
-        "rainChance": 14,
-        "precip": 0.618,
-        "wind": 8
+        "code": 3,
+        "label": "Cloudy",
+        "icon": "cloud",
+        "high": 41,
+        "low": 32,
+        "rainChance": 15,
+        "precip": 0,
+        "wind": 3
       },
-      "pack": "rain jacket · warm coat"
+      "pack": "warm coat"
     },
     {
       "date": "2027-01-07",
@@ -545,16 +545,16 @@
       },
       "breakfast": null,
       "weather": {
-        "code": 71,
-        "label": "Snow",
-        "icon": "snow",
-        "high": 35,
-        "low": 33,
-        "rainChance": 39,
-        "precip": 0.185,
-        "wind": 9
+        "code": 3,
+        "label": "Cloudy",
+        "icon": "cloud",
+        "high": 42,
+        "low": 32,
+        "rainChance": 30,
+        "precip": 0,
+        "wind": 4
       },
-      "pack": "rain jacket · warm coat"
+      "pack": "warm coat"
     },
     {
       "date": "2027-01-08",
@@ -698,11 +698,11 @@
         "code": 51,
         "label": "Drizzle",
         "icon": "rain",
-        "high": 36,
-        "low": 34,
-        "rainChance": 44,
+        "high": 42,
+        "low": 38,
+        "rainChance": 36,
         "precip": 0.047,
-        "wind": 8
+        "wind": 3
       },
       "pack": "warm coat"
     },
@@ -717,14 +717,14 @@
       "lunch": null,
       "breakfast": null,
       "weather": {
-        "code": 3,
-        "label": "Cloudy",
-        "icon": "cloud",
-        "high": 44,
-        "low": 34,
-        "rainChance": 32,
-        "precip": 0,
-        "wind": 4
+        "code": 51,
+        "label": "Drizzle",
+        "icon": "rain",
+        "high": 47,
+        "low": 40,
+        "rainChance": 31,
+        "precip": 0.047,
+        "wind": 5
       },
       "pack": null
     },
@@ -739,14 +739,14 @@
       "lunch": null,
       "breakfast": null,
       "weather": {
-        "code": 53,
-        "label": "Drizzle",
-        "icon": "rain",
-        "high": 47,
+        "code": 3,
+        "label": "Cloudy",
+        "icon": "cloud",
+        "high": 48,
         "low": 38,
         "rainChance": 16,
-        "precip": 0.035,
-        "wind": 9
+        "precip": 0,
+        "wind": 5
       },
       "pack": null
     },
@@ -877,14 +877,14 @@
       },
       "breakfast": null,
       "weather": {
-        "code": 63,
-        "label": "Rain",
+        "code": 55,
+        "label": "Drizzle",
         "icon": "rain",
-        "high": 46,
+        "high": 55,
         "low": 41,
-        "rainChance": 36,
-        "precip": 0.555,
-        "wind": 10
+        "rainChance": 30,
+        "precip": 0.169,
+        "wind": 12
       },
       "pack": "rain jacket · light jacket"
     },
@@ -1006,11 +1006,11 @@
         "code": 55,
         "label": "Drizzle",
         "icon": "rain",
-        "high": 48,
-        "low": 40,
-        "rainChance": 35,
-        "precip": 0.354,
-        "wind": 15
+        "high": 60,
+        "low": 53,
+        "rainChance": 43,
+        "precip": 0.098,
+        "wind": 16
       },
       "pack": "rain jacket · light jacket"
     }
